@@ -9,7 +9,7 @@ Original file is located at
 
 import numpy as np
 import pandas as pd
-df= pd.read_csv('/content/hospital_patient_raw.csv')
+df = pd.read_csv('hospital_patient_raw.csv') 
 print(df.head())
 
 
